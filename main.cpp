@@ -31,10 +31,11 @@ int main() {
   // Do not modify anything above
   //----------------------------------------------------------------------
 
-  // Try to print out the people in order, only working from currentPerson
+  // Print people in order
+  // Only use p1 and other pointers from calling getFriend
   // do not access the peopleVec
 
-  // Bob is Anna's first friend:
+  // Example: we can access p1's first friend to make a pointer to Bob
   Person* p2 = p1->getFriend(0);
   cout << p2->getName();
 }
